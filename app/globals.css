@@ -96,9 +96,12 @@ html {
   outline-offset: 2px;
 }
 
-/* Link styles */
-a {
+/* Link styles - only apply to links without explicit text color classes */
+a:not([class*="text-"]) {
   color: var(--primary);
+}
+
+a {
   text-decoration: none;
 }
 
