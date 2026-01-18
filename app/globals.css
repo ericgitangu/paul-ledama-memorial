@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Custom colors */
+  --color-memorial-gold: #D4A574;
+  --color-memorial-gold-light: #E8C9A8;
+  --color-memorial-blue: #4A90A4;
+  --color-memorial-blue-light: #8FC1D4;
+  --color-memorial-dove: #F5F0EB;
+  --color-memorial-slate: #1E293B;
+  --color-memorial-navy: #0F172A;
+
+  /* Fonts */
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-inter);
+}
+
+:root {
+  --background: #FDFCFA;
+  --foreground: #1E293B;
+  --muted: #64748B;
+  --muted-foreground: #94A3B8;
+  --card: #FFFFFF;
+  --card-foreground: #1E293B;
+  --primary: #4A90A4;
+  --primary-foreground: #FFFFFF;
+  --secondary: #D4A574;
+  --secondary-foreground: #1E293B;
+  --accent: #F5F0EB;
+  --accent-foreground: #1E293B;
+  --border: #E2E8F0;
+}
+
+.dark {
+  --background: #0F172A;
+  --foreground: #F1F5F9;
+  --muted: #94A3B8;
+  --muted-foreground: #64748B;
+  --card: #1E293B;
+  --card-foreground: #F1F5F9;
+  --primary: #8FC1D4;
+  --primary-foreground: #FFFFFF;
+  --secondary: #E8C9A8;
+  --secondary-foreground: #0F172A;
+  --accent: #334155;
+  --accent-foreground: #F1F5F9;
+  --border: #334155;
+}
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--accent);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--muted);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* Transition for theme switching */
+* {
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Focus styles */
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Link styles */
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Card styles */
+.card {
+  background: var(--card);
+  color: var(--card-foreground);
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+}
+
+/* Button base */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+/* Dove decorative element */
+.dove-bg {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cpath fill='%23D4A574' fill-opacity='0.05' d='M40 20c-5 0-10 5-15 10s-10 15-5 20 15 5 20 0 10-10 10-15-5-15-10-15z'/%3E%3C/svg%3E");
+}
+
+/* Floral accent */
+.floral-border {
+  border-image: linear-gradient(135deg, var(--secondary) 0%, transparent 50%, var(--secondary) 100%) 1;
+}
